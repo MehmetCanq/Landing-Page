@@ -1,0 +1,779 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description"
+        content="Dodge Challenger SRT – Sınırları aşan güç, yolu yutan performans. Efsanevi muscle car'ın en agresif versiyonuyla tanışın." />
+    <meta name="keywords" content="Dodge Challenger SRT, muscle car, yüksek performans, V8, Hellcat, Redeye" />
+    <meta name="author" content="Dodge Performance" />
+    <meta property="og:title" content="Dodge Challenger SRT" />
+    <meta property="og:description" content="Sınırları aşan güç, yolu yutan performans." />
+    <meta property="og:type" content="website" />
+    <title>Dodge Challenger SRT</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <header id="main-header" class="site-header" aria-label="Ana navigasyon">
+        <div class="header-inner">
+            <a href="#hero" class="logo" aria-label="Dodge Challenger ana sayfa">
+                <span class="logo-dodge">DODGE</span>
+                <span class="logo-model">CHALLENGER SRT</span>
+            </a>
+
+            <nav class="main-nav" id="main-nav" aria-label="Site menüsü">
+                <ul class="nav-list">
+                    <li><a href="#features" class="nav-link">Özellikler</a></li>
+                    <li><a href="#showcase" class="nav-link">Renkler</a></li>
+                    <li><a href="#design" class="nav-link">Tasarım</a></li>
+                    <li><a href="#performance" class="nav-link">Performans</a></li>
+                    <li><a href="#models" class="nav-link">Modeller</a></li>
+                    <li><a href="#contact" class="nav-link nav-cta">Test Sürüşü</a></li>
+                </ul>
+            </nav>
+
+            <button class="hamburger" id="hamburger-btn" aria-label="Menüyü aç/kapat" aria-expanded="false"
+                aria-controls="main-nav">
+                <span class="ham-line"></span>
+                <span class="ham-line"></span>
+                <span class="ham-line"></span>
+            </button>
+        </div>
+    </header>
+    <main id="scroll-container">
+
+        <section id="hero" class="section hero-section" aria-label="Giriş bölümü" scroll-snap-align="start">
+            <div class="hero-video-wrapper">
+                <video id="hero-video" class="hero-video" autoplay muted loop playsinline preload="auto"
+                    aria-hidden="true">
+                    <source src="carsv/giriş.mp4" type="video/mp4" />
+                    Tarayıcınız video oynatmayı desteklemiyor.
+                </video>
+                <div class="hero-overlay" aria-hidden="true"></div>
+            </div>
+
+            <div class="hero-content" id="hero-content" aria-live="polite">
+                <div class="hero-badge">SRT HELLCAT REDEYE</div>
+                <h1 class="hero-title">
+                    <span class="hero-title-line">CHALLENGER</span>
+                    <span class="hero-title-accent">SRT</span>
+                </h1>
+                <p class="hero-slogan">797 beygirlik öfke.<br />Asfalt bunu hak etmedi.</p>
+                <div class="hero-actions">
+                    <a href="#showcase" class="btn btn-primary">
+                        <span>Gücü Hisset</span>
+                        <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2">
+                            <path d="M5 12h14M12 5l7 7-7 7" />
+                        </svg>
+                    </a>
+                    <a href="#contact" class="btn btn-ghost">Test Sürüşü Al</a>
+                </div>
+                <div class="hero-specs" aria-label="Teknik özellikler özeti">
+                    <div class="hero-spec-item">
+                        <span class="spec-value">797</span>
+                        <span class="spec-label">Beygir Gücü</span>
+                    </div>
+                    <div class="hero-spec-divider" aria-hidden="true"></div>
+                    <div class="hero-spec-item">
+                        <span class="spec-value">707</span>
+                        <span class="spec-label">Nm Tork</span>
+                    </div>
+                    <div class="hero-spec-divider" aria-hidden="true"></div>
+                    <div class="hero-spec-item">
+                        <span class="spec-value">3.4s</span>
+                        <span class="spec-label">0-100 km/s</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="scroll-indicator" aria-hidden="true">
+                <span class="scroll-text">Kaydır</span>
+                <div class="scroll-chevron"></div>
+            </div>
+        </section>
+
+        <section id="features" class="section features-section" aria-label="Araç özellikleri">
+            <div class="section-container">
+                <div class="section-header">
+                    <span class="section-eyebrow">Neden Challenger?</span>
+                    <h2 class="section-title">Sınıfının Üzerinde<br /><em>Güç &amp; Teknoloji</em></h2>
+                </div>
+
+                <div class="features-grid">
+                    <article class="feature-card" aria-label="Motor performansı">
+                        <div class="feature-icon" aria-hidden="true">
+                            <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <rect x="8" y="20" width="48" height="28" rx="4" stroke="currentColor"
+                                    stroke-width="2.5" />
+                                <path d="M20 20V14h24v6" stroke="currentColor" stroke-width="2.5"
+                                    stroke-linecap="round" />
+                                <path d="M8 30h-4M60 30h-4" stroke="currentColor" stroke-width="2.5"
+                                    stroke-linecap="round" />
+                                <path d="M24 34h16M32 30v8" stroke="currentColor" stroke-width="2.5"
+                                    stroke-linecap="round" />
+                                <circle cx="20" cy="38" r="3" fill="currentColor" />
+                                <circle cx="44" cy="38" r="3" fill="currentColor" />
+                            </svg>
+                        </div>
+                        <h3 class="feature-title">6.2L Süperşarjlı V8</h3>
+                        <p class="feature-desc">Hellcat Redeye bloğu, 797 beygir gücü ve 707 Nm tork ile yolu silerken
+                            güveni hissettiren akustik bir kükreme sunar.</p>
+                        <div class="feature-stat"><span>797 HP</span></div>
+                    </article>
+
+                    <article class="feature-card featured" aria-label="Aerodinamik yapı">
+                        <div class="feature-badge" aria-label="Öne çıkan özellik">Öne Çıkan</div>
+                        <div class="feature-icon" aria-hidden="true">
+                            <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M4 40 Q16 16 32 14 Q48 12 60 40" stroke="currentColor" stroke-width="2.5"
+                                    stroke-linecap="round" />
+                                <path d="M12 40 Q24 26 32 24 Q40 22 52 40" stroke="currentColor" stroke-width="2.5"
+                                    stroke-linecap="round" opacity="0.5" />
+                                <line x1="32" y1="14" x2="32" y2="44" stroke="currentColor" stroke-width="2"
+                                    stroke-dasharray="3 3" />
+                                <path d="M20 44 h24" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" />
+                            </svg>
+                        </div>
+                        <h3 class="feature-title">Agresif Aerodinamik</h3>
+                        <p class="feature-desc">Özel aero kiti, büyük spoiler ve geniş fender flare'lar hem downforce
+                            üretir hem de o ikonik kaslı duruşu oluşturur.</p>
+                        <div class="feature-stat"><span>SRT Aero Kit</span></div>
+                    </article>
+
+                    <article class="feature-card" aria-label="Performans frenleme sistemi">
+                        <div class="feature-icon" aria-hidden="true">
+                            <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="32" cy="32" r="20" stroke="currentColor" stroke-width="2.5" />
+                                <circle cx="32" cy="32" r="10" stroke="currentColor" stroke-width="2"
+                                    stroke-dasharray="4 3" />
+                                <circle cx="32" cy="32" r="4" fill="currentColor" />
+                                <path d="M32 12 V8M32 56 V52M52 32 H56M8 32 H12" stroke="currentColor" stroke-width="2"
+                                    stroke-linecap="round" />
+                            </svg>
+                        </div>
+                        <h3 class="feature-title">Brembo Fren Sistemi</h3>
+                        <p class="feature-desc">6 pistonlu Brembo kaliperleri ve dev disk frenler, yüksek ısı altında
+                            bile tutarlı durma mesafesi ve güven sağlar.</p>
+                        <div class="feature-stat"><span>6-Piston Brembo</span></div>
+                    </article>
+
+                    <article class="feature-card" aria-label="Sürüş modu sistemi">
+                        <div class="feature-icon" aria-hidden="true">
+                            <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="32" cy="32" r="22" stroke="currentColor" stroke-width="2.5" />
+                                <path
+                                    d="M32 14 L36 24 L44 20 L38 30 L50 32 L40 36 L46 44 L32 38 L18 44 L24 36 L14 32 L26 30 L20 20 L28 24 Z"
+                                    fill="currentColor" opacity="0.2" />
+                                <path
+                                    d="M32 14 L36 24 L44 20 L38 30 L50 32 L40 36 L46 44 L32 38 L18 44 L24 36 L14 32 L26 30 L20 20 L28 24 Z"
+                                    stroke="currentColor" stroke-width="1.5" />
+                            </svg>
+                        </div>
+                        <h3 class="feature-title">Çoklu Sürüş Modları</h3>
+                        <p class="feature-desc">Track, Sport, Street ve Drag modu ile her anda tam kontrolü elinizde
+                            tutun. Elektronik sistemi ihtiyacınıza göre ayarlayın.</p>
+                        <div class="feature-stat"><span>6 Sürüş Modu</span></div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="showcase" class="section showcase-section" aria-label="Renk ve medya galerisi">
+            <div class="section-container showcase-outer">
+
+
+                <div class="section-header">
+                    <span class="section-eyebrow">Renk Koleksiyonu</span>
+                    <h2 class="section-title">Kendi Stilini<br /><em>Seç &amp; Hisset</em></h2>
+
+
+                    <div class="premium-tabs" role="tablist" aria-label="Premium renk seçimi">
+                        <button class="premium-tab active" id="tab-siyah" role="tab" aria-selected="true"
+                            aria-controls="panel-siyah" data-tab="siyah">
+                            <span class="tab-swatch" style="background:#1a1a1a; border-color:#555;"></span>
+                            Siyah
+                        </button>
+                        <button class="premium-tab" id="tab-beyaz" role="tab" aria-selected="false"
+                            aria-controls="panel-beyaz" data-tab="beyaz">
+                            <span class="tab-swatch" style="background:#e8e8e8; border-color:#fff;"></span>
+                            Beyaz
+                        </button>
+                        <button class="premium-tab" id="tab-kırmızı" role="tab" aria-selected="false"
+                            aria-controls="panel-kırmızı" data-tab="kırmızı">
+                            <span class="tab-swatch" style="background:#c0180c; border-color:#c0180c;"></span>
+                            Kırmızı
+                        </button>
+                        <button class="premium-tab" id="tab-mor" role="tab" aria-selected="false"
+                            aria-controls="panel-mor" data-tab="mor">
+                            <span class="tab-swatch" style="background:#800080; border-color:#800080;"></span>
+                            Mor
+                        </button>
+                        <button class="premium-tab" id="tab-carbon" role="tab" aria-selected="false"
+                            aria-controls="panel-carbon" data-tab="carbon">
+                            <span class="tab-swatch" style="background:#464545; border-color:#464545;"></span>
+                            Carbon
+                        </button>
+                        <button class="premium-tab" id="tab-yesil" role="tab" aria-selected="false"
+                            aria-controls="panel-yesil" data-tab="yesil">
+                            <span class="tab-swatch" style="background:#00FF00; border-color:#00FF00;"></span>
+                            Yeşil
+                        </button>
+                    </div>
+
+                    <div class="premium-panel active" id="panel-siyah" role="tabpanel" aria-labelledby="tab-siyah">
+                        <div class="premium-split">
+                            <div class="premium-video-col">
+                                <div class="premium-video-frame">
+                                    <video class="pv-vid" autoplay muted loop playsinline
+                                        aria-label="Dodge Challenger Siyah aksiyon videosu">
+                                        <source src="carsv/siyah1.mp4" type="video/mp4" />
+                                    </video>
+                                    <div class="pv-overlay" aria-hidden="true"></div>
+                                    <div class="pv-badge" aria-hidden="true">
+                                        <span class="pv-dot"></span>
+                                        <span>LIVE</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="premium-grid-col">
+                                <div class="premium-photo-grid">
+                                    <div class="pg-item pg-item1">
+                                        <img src="carsf/siyah1.jpg" alt="Dodge Challenger SRT Siyah" loading="lazy" />
+                                    </div>
+                                    <div class="pg-item pg-item2">
+                                        <img src="carsf/siyah3.png" alt="Dodge Challenger SRT Siyah" loading="lazy" />
+                                    </div>
+                                    <div class="pg-item pg-item3">
+                                        <img src="carsf/siyah2.png  " alt="Dodge Challenger SRT Siyah" loading="lazy" />
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="premium-panel" id="panel-beyaz" role="tabpanel" aria-labelledby="tab-beyaz" hidden>
+                        <div class="premium-split">
+                            <div class="premium-video-col">
+                                <div class="premium-video-frame">
+                                    <video class="pv-vid" autoplay muted loop playsinline
+                                        aria-label="Dodge Challenger Beyaz aksiyon videosu">
+                                        <source src="carsv/beyaz1.mp4" type="video/mp4" />
+                                    </video>
+                                    <div class="pv-overlay" aria-hidden="true"></div>
+                                    <div class="pv-badge" aria-hidden="true">
+                                        <span>LIVE</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="premium-grid-col">
+                                <div class="premium-photo-grid">
+                                    <div class="pg-item pg-item1">
+                                        <img src="carsf/beyaz3.png" alt="Dodge Challenger SRT Beyaz" loading="lazy" />
+                                    </div>
+                                    <div class="pg-item pg-item2">
+                                        <img src="carsf/beyaz2.png" alt="Dodge Challenger SRT Beyaz" loading="lazy" />
+                                    </div>
+                                    <div class="pg-item pg-item3">
+                                        <img src="carsf/beyaz1.png" alt="Dodge Challenger SRT" loading="lazy" />
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="premium-panel" id="panel-carbon" role="tabpanel" aria-labelledby="tab-carbon" hidden>
+                        <div class="premium-split">
+                            <div class="premium-video-col">
+                                <div class="premium-video-frame">
+                                    <video class="pv-vid" autoplay muted loop playsinline
+                                        aria-label="Dodge Challenger Carbon aksiyon videosu">
+                                        <source src="carsv/carbon1.mp4" type="video/mp4" />
+                                    </video>
+                                    <div class="pv-overlay" aria-hidden="true"></div>
+                                    <div class="pv-badge" aria-hidden="true">
+                                        <span>LIVE</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="premium-grid-col">
+                                <div class="premium-photo-grid">
+                                    <div class="pg-item pg-item1">
+                                        <img src="carsf/carbon3.png" alt="Dodge Challenger SRT Carbon" loading="lazy" />
+                                    </div>
+                                    <div class="pg-item pg-item2">
+                                        <img src="carsf/carbon2.png" alt="Dodge Challenger SRT Carbon" loading="lazy" />
+                                    </div>
+                                    <div class="pg-item pg-item3">
+                                        <img src="carsf/carbon1.png" alt="Dodge Challenger SRT" loading="lazy" />
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="premium-panel" id="panel-yesil" role="tabpanel" aria-labelledby="tab-yesil" hidden>
+                        <div class="premium-split">
+                            <div class="premium-video-col">
+                                <div class="premium-video-frame">
+                                    <video class="pv-vid" autoplay muted loop playsinline
+                                        aria-label="Dodge Challenger Yeşil aksiyon videosu">
+                                        <source src="carsv/yesil1.mp4" type="video/mp4" />
+                                    </video>
+                                    <div class="pv-overlay" aria-hidden="true"></div>
+                                    <div class="pv-badge" aria-hidden="true">
+                                        <span>LIVE</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="premium-grid-col">
+                                <div class="premium-photo-grid">
+                                    <div class="pg-item pg-item1">
+                                        <img src="carsf/yesil3.png" alt="Dodge Challenger SRT Yeşil" loading="lazy" />
+                                    </div>
+                                    <div class="pg-item pg-item2">
+                                        <img src="carsf/yesil2.png" alt="Dodge Challenger SRT Yeşil" loading="lazy" />
+                                    </div>
+                                    <div class="pg-item pg-item3">
+                                        <img src="carsf/yesil1.png" alt="Dodge Challenger SRT" loading="lazy" />
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="premium-panel" id="panel-mor" role="tabpanel" aria-labelledby="tab-mor" hidden>
+                        <div class="premium-split">
+                            <div class="premium-video-col">
+                                <div class="premium-video-frame">
+                                    <video class="pv-vid" autoplay muted loop playsinline
+                                        aria-label="Dodge Challenger Mor aksiyon videosu">
+                                        <source src="carsv/mor1.mp4" type="video/mp4" />
+                                    </video>
+                                    <div class="pv-overlay" aria-hidden="true"></div>
+                                    <div class="pv-badge" aria-hidden="true">
+                                        <span>LIVE</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="premium-grid-col">
+                                <div class="premium-photo-grid">
+                                    <div class="pg-item pg-item1">
+                                        <img src="carsf/mor3.png" alt="Dodge Challenger SRT Mor" loading="lazy" />
+                                    </div>
+                                    <div class="pg-item pg-item2">
+                                        <img src="carsf/mor2.png" alt="Dodge Challenger SRT Mor" loading="lazy" />
+                                    </div>
+                                    <div class="pg-item pg-item3">
+                                        <img src="carsf/mor1.png" alt="Dodge Challenger SRT" loading="lazy" />
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="premium-panel" id="panel-kırmızı" role="tabpanel" aria-labelledby="tab-kırmızı" hidden>
+                        <div class="premium-split">
+                            <div class="premium-video-col">
+                                <div class="premium-video-frame">
+                                    <video class="pv-vid" autoplay muted loop playsinline
+                                        aria-label="Dodge Challenger Kırmızı aksiyon videosu">
+                                        <source src="carsv/kırmızı1.mp4" type="video/mp4" />
+                                    </video>
+                                    <div class="pv-overlay" aria-hidden="true"></div>
+                                    <div class="pv-badge" aria-hidden="true">
+                                        <span>LIVE</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="premium-grid-col">
+                                <div class="premium-photo-grid">
+                                    <div class="pg-item pg-item1">
+                                        <img src="carsf/kırmızı4.png" alt="Dodge Challenger SRT Kırmızı"
+                                            loading="lazy" />
+                                    </div>
+                                    <div class="pg-item pg-item2">
+                                        <img src="carsf/kırmızı3.png" alt="Dodge Challenger SRT Kırmızı"
+                                            loading="lazy" />
+                                    </div>
+                                    <div class="pg-item pg-item3">
+                                        <img src="carsf/kırmızı1.png" alt="Dodge Challenger SRT" loading="lazy" />
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="design" class="section design-section" aria-label="Tasarım felsefesi">
+            <div class="design-bg" aria-hidden="true" style="background-image: url('carsf/a1.png');"></div>
+            <div class="design-bg-overlay" aria-hidden="true"></div>
+
+            <div class="section-container design-container">
+                <div class="design-layout">
+
+                    <div class="design-text-col">
+                        <span class="section-eyebrow">Tasarım Felsefesi</span>
+                        <h2 class="section-title">Kaslı Anatominin<br /><em>Saf Formu</em></h2>
+                        <p class="design-desc">Dodge Challenger SRT, 1970'lerin ruhunu modern mühendislik anlayışıyla
+                            birleştiriyor. Her çizgisi kasıtlı, her eğrisi işlevsel — bu araç sadece bir ulaşım aracı
+                            değil, yolda bir manifesto.</p>
+
+                        <div class="design-pillars">
+                            <div class="design-pillar">
+                                <div class="pillar-num" aria-hidden="true">01</div>
+                                <div class="pillar-body">
+                                    <h3 class="pillar-title">Agresif Duruş</h3>
+                                    <p class="pillar-desc">Geniş fender flare'lar ve alçak ağırlık merkezi,
+                                        hareketsizken bile güç hissi verir.</p>
+                                </div>
+                            </div>
+                            <div class="design-pillar">
+                                <div class="pillar-num" aria-hidden="true">02</div>
+                                <div class="pillar-body">
+                                    <h3 class="pillar-title">Aerodinamik Form</h3>
+                                    <p class="pillar-desc">SRT Widebody kiti, yüksek hızda maksimum downforce üretmek
+                                        için rüzgar tünelinde tasarlandı.</p>
+                                </div>
+                            </div>
+                            <div class="design-pillar">
+                                <div class="pillar-num" aria-hidden="true">03</div>
+                                <div class="pillar-body">
+                                    <h3 class="pillar-title">İkonik Silüet</h3>
+                                    <p class="pillar-desc">50 yılı aşkın Challenger mirasından beslenen hat dili — her
+                                        kuşakta daha keskin, daha sert.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="design-img-col">
+                        <div class="design-img-stack">
+                            <div class="dis-main">
+                                <img src="carsf/t2.png" alt="Dodge Challenger SRT dış tasarım detayı" loading="lazy" />
+                                <div class="dis-main-label" aria-hidden="true">Widebody Edition</div>
+                            </div>
+                            <div class="dis-secondary">
+                                <img src="carsf/a1.png" alt="Dodge Challenger SRT profil" loading="lazy" />
+                            </div>
+                            <div class="dis-stat-chip" aria-label="Widebody genişliği">
+                                <span class="chip-value">+3.5"</span>
+                                <span class="chip-label">Genişlik</span>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section id="performance" class="section performance-section" aria-label="Performans verileri">
+            <div class="perf-bg-img" aria-hidden="true" style="background-image: url('carsf/a2.png');"></div>
+            <div class="perf-overlay" aria-hidden="true"></div>
+            <div class="section-container perf-container">
+                <div class="section-header perf-header">
+                    <span class="section-eyebrow">Sayıların Dili</span>
+                    <h2 class="section-title">Performans<br /><em>Verileri</em></h2>
+                </div>
+
+                <div class="perf-stats-grid" role="list" aria-label="Performans istatistikleri">
+                    <div class="perf-stat-card" role="listitem">
+                        <div class="perf-stat-number" data-target="797" aria-label="797 beygir gücü">0</div>
+                        <div class="perf-stat-unit">HP</div>
+                        <div class="perf-stat-label">Beygir Gücü</div>
+                        <div class="perf-stat-bar" aria-hidden="true">
+                            <div class="perf-bar-fill" style="--target-width: 92%;"></div>
+                        </div>
+                    </div>
+                    <div class="perf-stat-card" role="listitem">
+                        <div class="perf-stat-number" data-target="707" aria-label="707 Nm tork">0</div>
+                        <div class="perf-stat-unit">Nm</div>
+                        <div class="perf-stat-label">Maksimum Tork</div>
+                        <div class="perf-stat-bar" aria-hidden="true">
+                            <div class="perf-bar-fill" style="--target-width: 85%;"></div>
+                        </div>
+                    </div>
+                    <div class="perf-stat-card" role="listitem">
+                        <div class="perf-stat-number" data-target="334" aria-label="334 km/s maksimum hız">0</div>
+                        <div class="perf-stat-unit">km/h</div>
+                        <div class="perf-stat-label">Maks. Hız</div>
+                        <div class="perf-stat-bar" aria-hidden="true">
+                            <div class="perf-bar-fill" style="--target-width: 78%;"></div>
+                        </div>
+                    </div>
+                    <div class="perf-stat-card" role="listitem">
+                        <div class="perf-stat-number" data-target="34" aria-label="3.4 saniye 0-100 km/h">0</div>
+                        <div class="perf-stat-unit">sn</div>
+                        <div class="perf-stat-label">0–100 km/h</div>
+                        <div class="perf-stat-bar" aria-hidden="true">
+                            <div class="perf-bar-fill" style="--target-width: 88%;"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="models" class="section models-section" aria-label="SRT model karşılaştırması">
+            <div class="section-container">
+                <div class="section-header" style="text-align:center;">
+                    <span class="section-eyebrow"
+                        style="padding-left:0; margin-left:auto; margin-right:auto; display:block; text-align:center;">Hangi
+                        Beast Seni Çağırıyor?</span>
+                    <h2 class="section-title" style="text-align:center;">SRT<em> Ailesi</em></h2>
+                    <span class="section-eyebrow" style="padding-left:0; margin: 0 auto; display:block;">&nbsp;</span>
+                </div>
+
+                <div class="models-grid">
+
+                    <article class="model-card" aria-label="Challenger SRT Hellcat">
+                        <div class="model-card-img">
+                            <img src="carsf/beyaz3.png" alt="Dodge Challenger SRT Hellcat" loading="lazy" />
+                            <div class="model-card-img-overlay" aria-hidden="true"></div>
+                        </div>
+                        <div class="model-card-body">
+                            <div class="model-badge">BAŞLANGIÇ</div>
+                            <h3 class="model-name">SRT Hellcat</h3>
+                            <p class="model-tagline">Sokağı kontrol eden efsane.</p>
+                            <ul class="model-specs" aria-label="Teknik özet">
+                                <li><span class="ms-label">Motor</span><span class="ms-val">6.2L V8</span></li>
+                                <li><span class="ms-label">Güç</span><span class="ms-val">717 HP</span></li>
+                                <li><span class="ms-label">0-100</span><span class="ms-val">3.7 sn</span></li>
+                            </ul>
+                            <a href="#contact" class="btn btn-ghost model-btn">Sürüş Talebi</a>
+                        </div>
+                    </article>
+
+                    <article class="model-card model-card--featured" aria-label="Challenger SRT Hellcat Redeye">
+                        <div class="model-card-badge-top">EN ÇOK TERCİH</div>
+                        <div class="model-card-img">
+                            <img src="carsf/kırmızı1.png" alt="Dodge Challenger SRT Hellcat Redeye" loading="lazy" />
+                            <div class="model-card-img-overlay" aria-hidden="true"></div>
+                        </div>
+                        <div class="model-card-body">
+                            <div class="model-badge model-badge--red">EN GÜÇLÜ</div>
+                            <h3 class="model-name">SRT Hellcat Redeye</h3>
+                            <p class="model-tagline">797 beygir. Sınır yok.</p>
+                            <ul class="model-specs" aria-label="Teknik özet">
+                                <li><span class="ms-label">Motor</span><span class="ms-val">6.2L V8 SC</span></li>
+                                <li><span class="ms-label">Güç</span><span class="ms-val">797 HP</span></li>
+                                <li><span class="ms-label">0-100</span><span class="ms-val">3.4 sn</span></li>
+                            </ul>
+                            <a href="#contact" class="btn btn-primary model-btn">Sürüş Talebi</a>
+                        </div>
+                    </article>
+
+                    <article class="model-card" aria-label="Challenger SRT Super Stock">
+                        <div class="model-card-img">
+                            <img src="carsf/carbon1.png" alt="Dodge Challenger SRT Super Stock" loading="lazy" />
+                            <div class="model-card-img-overlay" aria-hidden="true"></div>
+                        </div>
+                        <div class="model-card-body">
+                            <div class="model-badge">PIST ODAKLI</div>
+                            <h3 class="model-name">SRT Demon 170</h3>
+                            <p class="model-tagline">Drag pistine özel doğan güç.</p>
+                            <ul class="model-specs" aria-label="Teknik özet">
+                                <li><span class="ms-label">Motor</span><span class="ms-val">6.2L V8 SC</span></li>
+                                <li><span class="ms-label">Güç</span><span class="ms-val">1025 HP</span></li>
+                                <li><span class="ms-label">0-100</span><span class="ms-val">1.66 sn</span></li>
+                            </ul>
+                            <a href="#contact" class="btn btn-ghost model-btn">Sürüş Talebi</a>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="section contact-section" aria-label="İletişim ve test sürüşü formu">
+            <div class="section-container">
+                <div class="contact-layout">
+                    <div class="contact-info">
+                        <span class="section-eyebrow">Bir Adım Öne Geç</span>
+                        <h2 class="section-title contact-title">Deneyimi<br /><em>Yaşa</em></h2>
+                        <p class="contact-desc">Challenger SRT'nin 797 beygirlik gücünü bizzat deneyimleyin. E-posta
+                            adresinizi bırakın, sizi test sürüşü için arayalım.</p>
+                        <ul class="contact-perks" aria-label="Test sürüşü avantajları">
+                            <li>
+                                <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                                    stroke="currentColor" stroke-width="2">
+                                    <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
+                                    <polyline points="22 4 12 14.01 9 11.01" />
+                                </svg>
+                                Profesyonel pist ortamında test fırsatı
+                            </li>
+                            <li>
+                                <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                                    stroke="currentColor" stroke-width="2">
+                                    <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
+                                    <polyline points="22 4 12 14.01 9 11.01" />
+                                </svg>
+                                Kişisel danışman eşliğinde araç tanıtımı
+                            </li>
+                            <li>
+                                <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                                    stroke="currentColor" stroke-width="2">
+                                    <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
+                                    <polyline points="22 4 12 14.01 9 11.01" />
+                                </svg>
+                                Özel fiyatlandırma ve ödeme avantajları
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="contact-form-wrapper">
+                        <form id="contact-form" class="contact-form" novalidate aria-label="Test sürüşü başvuru formu">
+                            <div class="form-group">
+                                <label for="full-name" class="form-label">Ad Soyad <span
+                                        aria-hidden="true">*</span></label>
+                                <input type="text" id="full-name" name="full-name" class="form-input"
+                                    placeholder="Adınız ve soyadınız" autocomplete="name" required aria-required="true"
+                                    aria-describedby="name-error" />
+                                <span class="form-error" id="name-error" role="alert" aria-live="polite"></span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="email" class="form-label">E-posta Adresi <span
+                                        aria-hidden="true">*</span></label>
+                                <input type="email" id="email" name="email" class="form-input"
+                                    placeholder="ornek@email.com" autocomplete="email" required aria-required="true"
+                                    aria-describedby="email-error" />
+                                <span class="form-error" id="email-error" role="alert" aria-live="polite"></span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="phone" class="form-label">Telefon (İsteğe bağlı)</label>
+                                <input type="tel" id="phone" name="phone" class="form-input"
+                                    placeholder="+90 5XX XXX XX XX" autocomplete="tel" />
+                            </div>
+
+                            <div class="form-group">
+                                <label for="interest" class="form-label">İlgilendiğiniz Model</label>
+                                <select id="interest" name="interest" class="form-input form-select">
+                                    <option value="">Seçiniz...</option>
+                                    <option value="srt-hellcat">Challenger SRT Hellcat</option>
+                                    <option value="srt-redeye">Challenger SRT Hellcat Redeye</option>
+                                    <option value="srt-jailbreak">Challenger SRT Jailbreak</option>
+                                    <option value="srt-super-stock">Challenger SRT Demon 170</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group form-checkbox-group">
+                                <label class="form-checkbox-label">
+                                    <input type="checkbox" id="privacy" name="privacy" required aria-required="true"
+                                        aria-describedby="privacy-error" />
+                                    <span class="checkbox-custom" aria-hidden="true"></span>
+                                    <span>Kişisel verilerimin işlenmesine ilişkin <a href="#" class="form-link">gizlilik
+                                            politikasını</a> okudum ve kabul ediyorum.</span>
+                                </label>
+                                <span class="form-error" id="privacy-error" role="alert" aria-live="polite"></span>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary btn-full" id="submit-btn">
+                                <span id="submit-text">Test Sürüşü Talep Et</span>
+                                <span id="submit-spinner" class="spinner" aria-hidden="true" hidden></span>
+                            </button>
+                        </form>
+
+                        <div class="form-success" id="form-success" hidden role="alert" aria-live="assertive">
+                            <svg aria-hidden="true" width="48" height="48" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="2">
+                                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
+                                <polyline points="22 4 12 14.01 9 11.01" />
+                            </svg>
+                            <p>Talebiniz Alınmıştır!<br><span
+                                    style="font-size:0.75rem; font-weight:400; color: var(--clr-light-mid); text-transform:none; letter-spacing:0.03em;">En
+                                    kısa sürede sizinle iletişime geçeceğiz.</span></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <footer class="site-footer" aria-label="Site alt bilgisi">
+                <div class="footer-inner">
+                    <div class="footer-top">
+                        <div class="footer-brand">
+                            <a href="#hero" class="logo footer-logo" aria-label="Dodge Challenger ana sayfa">
+                                <span class="logo-dodge">DODGE</span>
+                                <span class="logo-model">CHALLENGER SRT</span>
+                            </a>
+                            <p class="footer-tagline">Yolu hisseden sürücüler için.</p>
+                        </div>
+
+                        <nav class="footer-nav" aria-label="Alt navigasyon">
+                            <div class="footer-nav-col">
+                                <h4 class="footer-nav-title">Araç</h4>
+                                <ul>
+                                    <li><a href="#features">Özellikler</a></li>
+                                    <li><a href="#showcase">Renkler</a></li>
+                                    <li><a href="#performance">Performans</a></li>
+                                </ul>
+                            </div>
+                            <div class="footer-nav-col">
+                                <h4 class="footer-nav-title">İletişim</h4>
+                                <ul>
+                                    <li><a href="#contact">Test Sürüşü</a></li>
+                                    <li><a href="#" style="display:block;">info@dodge-tr.com</a></li>
+                                    <li><a href="#" style="display:block;">0800 123 45 67</a></li>
+                                </ul>
+                            </div>
+                            <div class="footer-nav-col">
+                                <h4 class="footer-nav-title">Sosyal Medya</h4>
+                                <ul class="footer-social">
+                                    <li>
+                                        <a href="https://instagram.com/dodgeofficial" target="_blank"
+                                            rel="noopener noreferrer" aria-label="Dodge Instagram sayfası">
+                                            <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24"
+                                                fill="none" stroke="currentColor" stroke-width="2">
+                                                <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+                                                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                                                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+                                            </svg>
+                                            Instagram
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="https://youtube.com/dodge" target="_blank" rel="noopener noreferrer"
+                                            aria-label="Dodge YouTube kanalı">
+                                            <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24"
+                                                fill="none" stroke="currentColor" stroke-width="2">
+                                                <path
+                                                    d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 0 0-1.95 1.96A29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58A2.78 2.78 0 0 0 3.41 19.6C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.95-1.95A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z" />
+                                                <polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02" />
+                                            </svg>
+                                            YouTube
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="https://twitter.com/dodge" target="_blank" rel="noopener noreferrer"
+                                            aria-label="Dodge Twitter/X sayfası">
+                                            <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24"
+                                                fill="none" stroke="currentColor" stroke-width="2">
+                                                <path
+                                                    d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z" />
+                                            </svg>
+                                            Twitter / X
+                                        </a>
+                                    </li>
+                                </ul>
+                            </div>
+                        </nav>
+                    </div>
+                </div>
+            </footer>
+        </section>
+    </main>
+
+    <script src="script.js" defer></script>
+</body>
+
+</html>
